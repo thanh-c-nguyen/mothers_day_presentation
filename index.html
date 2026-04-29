@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Mother's Day Around the World</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/night.css">
+
+  <style>
+    :root {
+      --accent: #ffb6c1;
+      --accent-strong: #ff6b9d;
+      --gold: #ffd700;
+    }
+
+    .reveal h1, .reveal h2, .reveal h3 {
+      text-transform: none;
+      letter-spacing: -0.01em;
+    }
+
+    .reveal .country {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      text-align: left;
+    }
+
+    .reveal .country .photo {
+      width: 100%;
+      height: 60vh;
+      background-size: cover;
+      background-position: center;
+      border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .reveal .country .body {
+      padding: 0 0.5rem;
+    }
+
+    .reveal .country .flag {
+      font-size: 4rem;
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .reveal .country h2 {
+      font-size: 2.2rem;
+      margin: 0 0 0.5rem 0;
+      color: var(--accent);
+    }
+
+    .reveal .country .subtitle {
+      font-size: 1rem;
+      color: #aaa;
+      margin-bottom: 1.2rem;
+      font-style: italic;
+    }
+
+    .reveal .country ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .reveal .country ul li {
+      font-size: 1.15rem;
+      line-height: 1.5;
+      margin-bottom: 0.8rem;
+      padding-left: 1.4rem;
+      position: relative;
+    }
+
+    .reveal .country ul li::before {
+      content: "🌷";
+      position: absolute;
+      left: 0;
+      font-size: 0.9rem;
+    }
+
+    .reveal .divider {
+      text-align: center;
+    }
+
+    .reveal .divider .eyebrow {
+      font-size: 1rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .reveal .divider h2 {
+      font-size: 3.5rem;
+      margin: 0;
+    }
+
+    .reveal .divider .presenter {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-top: 1.5rem;
+      font-style: italic;
+    }
+
+    .reveal .hook {
+      text-align: center;
+    }
+
+    .reveal .hook .stats {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      margin: 2rem 0;
+    }
+
+    .reveal .hook .big-stat {
+      font-size: 7rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .reveal .hook .stat-label {
+      font-size: 1rem;
+      color: #ddd;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .reveal .hook .punchline {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-top: 2rem;
+    }
+
+    .reveal .title-slide {
+      text-align: center;
+    }
+
+    .reveal .title-slide h1 {
+      font-size: 3.5rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .reveal .title-slide .tagline {
+      font-size: 1.3rem;
+      color: #ccc;
+      font-style: italic;
+      margin-bottom: 3rem;
+    }
+
+    .reveal .title-slide .presenters {
+      font-size: 1rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #aaa;
+    }
+
+    .reveal .closing {
+      text-align: center;
+    }
+
+    .reveal .closing h2 {
+      font-size: 2.8rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .reveal .closing .same-idea {
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin-bottom: 2.5rem;
+    }
+
+    .reveal .closing .thanks {
+      font-size: 4rem;
+      color: white;
+    }
+
+    /* Section dividers get a soft gradient */
+    .bg-rose { background: linear-gradient(135deg, #5a2a4a 0%, #8a3a5a 100%); }
+    .bg-gift { background: linear-gradient(135deg, #2a4a5a 0%, #3a6a8a 100%); }
+    .bg-surprise { background: linear-gradient(135deg, #4a3a5a 0%, #6a4a8a 100%); }
+    .bg-warm { background: linear-gradient(135deg, #3a1a2a 0%, #5a2a3a 100%); }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ============================================================ -->
+      <!-- SLIDE 1: TITLE -->
+      <!-- ============================================================ -->
+      <section data-background-color="#3a1a2a"
+               data-background-image="https://images.unsplash.com/photo-1576696058573-12b47c49559e?w=1920&q=80"
+               data-background-opacity="0.5">
+        <div class="title-slide">
+          <h1>Mother's Day<br>Around the World</h1>
+          <p class="tagline">A whirlwind tour of 12 traditions in 10 minutes</p>
+          <p class="presenters">Presenter A · Presenter B · Presenter C</p>
+        </div>
+        <aside class="notes">
+          - Welcome everyone! Today we're taking you around the world for a quick tour of Mother's Day.
+          - 3 of us, ~10 minutes, 12 countries.
+          - I'll kick us off with traditions and rituals.
+          - Replace "Presenter A/B/C" in the deck with the real names before presenting.
+        </aside>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SLIDE 2: HOOK -->
+      <!-- ============================================================ -->
+      <section data-background-color="#2a1a3a"
+               data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80"
+               data-background-opacity="0.25">
+        <div class="hook">
+          <h2 style="color: var(--accent); margin-bottom: 1.5rem;">Did you know?</h2>
+          <div class="stats">
+            <div>
+              <div class="big-stat">50+</div>
+              <div class="stat-label">Countries celebrate</div>
+            </div>
+            <div>
+              <div class="big-stat">12+</div>
+              <div class="stat-label">Different dates</div>
+            </div>
+          </div>
+          <p class="punchline">Same idea. Wildly different traditions.</p>
+        </div>
+        <aside class="notes">
+          - Quick gut-check: Mother's Day is celebrated in over 50 countries.
+          - But not always the same Sunday — there are at least 12 different dates worldwide.
+          - In Mexico it's May 10. In Thailand it's August 12. In the UK it moves with Lent.
+          - Today we'll see HOW different these celebrations look.
+        </aside>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- PART 1: TRADITIONS & RITUALS (Presenter A) -->
+      <!-- ============================================================ -->
+      <section class="bg-rose" data-transition="fade">
+        <div class="divider">
+          <p class="eyebrow">Part 1 of 3</p>
+          <h2>Traditions &amp; Rituals</h2>
+          <p class="presenter">Presented by Presenter A</p>
+        </div>
+        <aside class="notes">
+          - We start with the rituals — the things families *do* on this day.
+          - Four countries: Mexico, Ethiopia, Thailand, India.
+          - These aren't just gestures — they're full-on ceremonies.
+        </aside>
+      </section>
+
+      <!-- SLIDE 4: MEXICO -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1660843836089-752e28601a8b?w=1280&q=80'); background-color: #5a2a3a;"></div>
+          <div class="body">
+            <div class="flag">🇲🇽</div>
+            <h2>Mexico</h2>
+            <p class="subtitle">Día de las Madres · May 10 (fixed)</p>
+            <ul>
+              <li>Mariachis arrive at <strong>dawn</strong> to wake mom with "Las Mañanitas"</li>
+              <li>Breakfast in bed, then a long family lunch</li>
+              <li>Schools and many businesses close — it's basically a holiday</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Mexico is one of the few countries with a fixed date — always May 10, regardless of weekday.
+          - The whole country slows down. If May 10 falls on a Tuesday, Tuesday is the day.
+          - Pronunciation: "Las Mañanitas" = "lahs mah-nyah-NEE-tahs". It's the same song they sing at birthdays.
+          - Often hired *by the kids*, sometimes at 5am. Mom is woken up to live mariachi music.
+        </aside>
+      </section>
+
+      <!-- SLIDE 5: ETHIOPIA -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1530313292289-fa316f332666?w=1280&q=80'); background-color: #5a3a2a;"></div>
+          <div class="body">
+            <div class="flag">🇪🇹</div>
+            <h2>Ethiopia</h2>
+            <p class="subtitle">Antrosht · End of rainy season (mid-fall)</p>
+            <ul>
+              <li><strong>Three-day feast</strong> — not just a Sunday brunch</li>
+              <li>Daughters bring vegetables &amp; cheese; sons bring meat</li>
+              <li>Songs and dances honor family heroes across generations</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Pronunciation: "Antrosht" = "ahn-TROHSHT".
+          - Tied to seasons, not the calendar — celebrated when the rainy season ends and skies clear.
+          - The food split (daughters/sons) means the feast is a true family collaboration.
+          - Singing tradition: songs about ancestors and family heroes — heavy on storytelling.
+        </aside>
+      </section>
+
+      <!-- SLIDE 6: THAILAND -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1658348900842-8c312b8a0c29?w=1280&q=80'); background-color: #2a4a3a;"></div>
+          <div class="body">
+            <div class="flag">🇹🇭</div>
+            <h2>Thailand</h2>
+            <p class="subtitle">Wan Mae · August 12 (Queen Mother's birthday)</p>
+            <ul>
+              <li>Tied to the late <strong>Queen Sirikit's birthday</strong></li>
+              <li>Kids give moms <strong>jasmine flowers</strong> — the symbol of motherly love</li>
+              <li>National holiday since 1976; parades and candle lighting</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Different from Western Mother's Day — it honors the country's Queen Mother as well as your own.
+          - August 12 is fixed: the late Queen Sirikit's birthday.
+          - Jasmine: white, fragrant — it's chosen because the scent symbolizes pure, unconditional love.
+          - You'll see kids kneel and present jasmine garlands to their mothers.
+        </aside>
+      </section>
+
+      <!-- SLIDE 7: INDIA -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1589169011402-8b2cbd1ee593?w=1280&q=80'); background-color: #5a3a4a;"></div>
+          <div class="body">
+            <div class="flag">🇮🇳</div>
+            <h2>India</h2>
+            <p class="subtitle">Two traditions running side by side</p>
+            <ul>
+              <li>Ancient: <strong>Durga Puja</strong> — 10 days honoring the divine mother goddess</li>
+              <li>Modern: 2nd Sunday of May — brunch, cards, social media posts</li>
+              <li>Increasingly popular gift: a custom sari or jewelry</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - India is fascinating because it has BOTH a centuries-old tradition AND the imported Western one.
+          - Durga Puja honors the goddess Durga — "the mother of all" — over 10 days, mostly in autumn.
+          - The Western Mother's Day arrived via globalization and is huge with younger generations.
+          - Both can coexist in the same family.
+          - → Now I'll hand over to Presenter B for foods and gifts.
+        </aside>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- PART 2: FOODS & GIFTS (Presenter B) -->
+      <!-- ============================================================ -->
+      <section class="bg-gift" data-transition="fade">
+        <div class="divider">
+          <p class="eyebrow">Part 2 of 3</p>
+          <h2>Foods &amp; Gifts</h2>
+          <p class="presenter">Presented by Presenter B</p>
+        </div>
+        <aside class="notes">
+          - Thanks Presenter A.
+          - Now: what's actually exchanged on this day?
+          - Four countries — Japan, France, UK, USA.
+          - Each has a specific food, flower, or gift that's iconic.
+        </aside>
+      </section>
+
+      <!-- SLIDE 9: JAPAN -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1699316048896-928064608723?w=1280&q=80'); background-color: #5a2a2a;"></div>
+          <div class="body">
+            <div class="flag">🇯🇵</div>
+            <h2>Japan</h2>
+            <p class="subtitle">Haha no Hi · 2nd Sunday of May</p>
+            <ul>
+              <li><strong>Red carnations</strong> — THE Mother's Day flower</li>
+              <li>Handmade cards &amp; drawings, often from school</li>
+              <li>"Shoulder massage coupons" are a real thing kids give</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Adopted post-WWII but feels deeply Japanese now.
+          - Red carnations specifically — white was originally for mothers who'd passed, but red dominates today.
+          - Schools spend the week leading up to it making cards and drawings.
+          - The shoulder-massage-coupon is a real cultural artifact — DIY booklet of "free hugs / free massages".
+        </aside>
+      </section>
+
+      <!-- SLIDE 10: FRANCE -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1620525429871-81919b5bd668?w=1280&q=80'); background-color: #3a2a5a;"></div>
+          <div class="body">
+            <div class="flag">🇫🇷</div>
+            <h2>France</h2>
+            <p class="subtitle">Fête des Mères · Last Sunday of May</p>
+            <ul>
+              <li>Officially codified into <strong>law in 1950</strong></li>
+              <li>Family lunch is the centerpiece</li>
+              <li>The signature gift: a <strong>cake decorated like a bouquet</strong></li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Pronunciation: "Fête des Mères" = "fet day mehr".
+          - Origins go back to Napoleon honoring large families, made official by law in 1950.
+          - The flower-shaped cake is the iconic gift — bakeries display them all week.
+          - Edge case: if last Sunday of May is Pentecost, it bumps to first Sunday of June.
+        </aside>
+      </section>
+
+      <!-- SLIDE 11: UK -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1650012762279-e8b5f90f504f?w=1280&q=80'); background-color: #4a3a2a;"></div>
+          <div class="body">
+            <div class="flag">🇬🇧</div>
+            <h2>United Kingdom</h2>
+            <p class="subtitle">Mothering Sunday · 4th Sunday of Lent</p>
+            <ul>
+              <li>Predates the American version by <strong>~400 years</strong></li>
+              <li>The traditional treat: <strong>simnel cake</strong> — fruitcake with marzipan</li>
+              <li>11 marzipan balls on top — the apostles, minus Judas</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Mothering Sunday started in the 16th century — about returning to your "mother church".
+          - Servants got the day off to visit family — often the only day all year they could.
+          - Simnel cake: rich fruitcake with a layer of marzipan baked inside AND on top.
+          - The 11 marzipan balls = 12 apostles minus Judas. Judas didn't get a ball.
+          - Date moves with Lent — usually mid-March.
+        </aside>
+      </section>
+
+      <!-- SLIDE 12: USA -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1583254211338-57f4b21ed0f5?w=1280&q=80'); background-color: #2a3a5a;"></div>
+          <div class="body">
+            <div class="flag">🇺🇸</div>
+            <h2>United States</h2>
+            <p class="subtitle">Mother's Day · 2nd Sunday of May</p>
+            <ul>
+              <li>Officially declared by Woodrow Wilson in <strong>1914</strong></li>
+              <li>$35B+ industry — busiest day of the year for restaurants</li>
+              <li>Plot twist: founder Anna Jarvis tried to <strong>cancel it</strong> — too commercial</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Anna Jarvis pushed Congress to make this a holiday in 1914.
+          - Within a decade, she was *trying to undo it* — said Hallmark and florists had ruined the meaning.
+          - She was arrested at a Mother's Day rally for protesting the commercialization.
+          - Spent her own fortune trying to get it un-recognized. Died penniless.
+          - → Now Presenter C will take us to the surprising customs.
+        </aside>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- PART 3: SURPRISING CUSTOMS (Presenter C) -->
+      <!-- ============================================================ -->
+      <section class="bg-surprise" data-transition="fade">
+        <div class="divider">
+          <p class="eyebrow">Part 3 of 3</p>
+          <h2>Surprising Customs</h2>
+          <p class="presenter">Presented by Presenter C</p>
+        </div>
+        <aside class="notes">
+          - Thanks Presenter B.
+          - These are the four traditions that genuinely surprised us when researching.
+          - Some are funny, some are deeply moving.
+          - Serbia, Bolivia, Nepal, Vietnam.
+        </aside>
+      </section>
+
+      <!-- SLIDE 14: SERBIA -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1768563281489-52b4130c49a6?w=1280&q=80'); background-color: #5a3a3a;"></div>
+          <div class="body">
+            <div class="flag">🇷🇸</div>
+            <h2>Serbia</h2>
+            <p class="subtitle">Materice · 3rd Sunday before Christmas</p>
+            <ul>
+              <li>Kids burst in early and <strong>tie up mom</strong> with ribbon</li>
+              <li>She "buys her freedom" with candy hidden under her pillow</li>
+              <li>Bonus: Father's Day, the kids tie up dad too. Fair's fair.</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Pronunciation: "Materice" = "mah-TAIR-eet-seh".
+          - Part of a 3-week sequence: Children's Day, Mother's Day, Father's Day — leading into Christmas.
+          - The kids actually tie her to a chair or to the bed. Playfully. With ribbon.
+          - She has prepared candy/gifts the night before, hidden under the pillow, for ransom.
+          - Yes — same thing happens to dad the next week. Equal opportunity tying-up.
+        </aside>
+      </section>
+
+      <!-- SLIDE 15: BOLIVIA -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1603980639607-fa06e8484f60?w=1280&q=80'); background-color: #3a4a2a;"></div>
+          <div class="body">
+            <div class="flag">🇧🇴</div>
+            <h2>Bolivia</h2>
+            <p class="subtitle">Día de la Madre Boliviana · May 27</p>
+            <ul>
+              <li>Honors heroines of the <strong>Battle of La Coronilla (1812)</strong></li>
+              <li>Women, children, and elders defended Cochabamba while men fought elsewhere</li>
+              <li>Schools host plays and ceremonies in their memory</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Most Mother's Days celebrate motherhood broadly. Bolivia's celebrates a specific historical event.
+          - 1812: Spanish forces approaching Cochabamba. Men were away fighting.
+          - Women, children, and elders took up arms and defended the city. Many died.
+          - Date set by congressional decree in 1927.
+          - Schools host plays — moms watch their kids reenact the battle.
+        </aside>
+      </section>
+
+      <!-- SLIDE 16: NEPAL -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1678628103955-3ebaeb4d6d1f?w=1280&q=80'); background-color: #2a3a4a;"></div>
+          <div class="body">
+            <div class="flag">🇳🇵</div>
+            <h2>Nepal</h2>
+            <p class="subtitle">Mata Tirtha Aunsi · April–May new moon</p>
+            <ul>
+              <li>If mom is alive: bring sweets, flowers, and gifts</li>
+              <li>If she has passed: <strong>pilgrimage to Mata Tirtha pond</strong></li>
+              <li>Believers say they see her face reflected in the water</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Pronunciation: "Mata Tirtha Aunsi" = "MAH-tah TEER-tah OWN-see".
+          - "Mother Pilgrimage New Moon Day" — lunar calendar, late April / early May.
+          - Centuries old. The pond is near Kathmandu.
+          - The pilgrimage is for those whose mothers have passed — they bathe in the pond and look for her reflection.
+          - It's one of the few traditions that explicitly addresses grief.
+        </aside>
+      </section>
+
+      <!-- SLIDE 17: VIETNAM -->
+      <section data-background-color="#1a1a1a">
+        <div class="country">
+          <div class="photo" style="background-image: url('https://images.unsplash.com/photo-1717347847204-ffebc30cc751?w=1280&q=80'); background-color: #4a2a2a;"></div>
+          <div class="body">
+            <div class="flag">🇻🇳</div>
+            <h2>Vietnam</h2>
+            <p class="subtitle">Lễ Vu Lan · 15th day of 7th lunar month</p>
+            <ul>
+              <li>Buddhist festival of filial piety</li>
+              <li><strong>Red rose</strong> pinned to your shirt if your mother is alive</li>
+              <li><strong>White rose</strong> if she has passed</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          - Pronunciation: "Vu Lan" = "voo lahn".
+          - Buddhist origin: the legend of monk Mục Liên rescuing his mother from suffering in the afterlife.
+          - The rose-pinning ceremony happens at temples — everyone walks around with their rose visible.
+          - It's an instant, silent signal of who's still got their mom and who's lost her.
+          - Probably the most emotionally striking custom we found. People often cry at the ceremony.
+          - → That brings us to the close.
+        </aside>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SLIDE 18: CLOSING -->
+      <!-- ============================================================ -->
+      <section class="bg-warm" data-transition="fade">
+        <div class="closing">
+          <h2>Different dates.<br>Different rituals.</h2>
+          <p class="same-idea">Same idea, everywhere.</p>
+          <p class="thanks">💐 Thank you 💐</p>
+          <p style="font-size: 1rem; color: #aaa; margin-top: 2rem;">Questions?</p>
+        </div>
+        <aside class="notes">
+          - Whether it's mariachis at dawn, simnel cake, or a red rose pinned at a temple —
+          - Every culture has carved out a day to say: I see you, mom. Thank you.
+          - Maybe call your own mom this weekend.
+          - Open the floor to questions.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/notes/notes.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/markdown/markdown.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      plugins: [RevealNotes, RevealMarkdown]
+    });
+  </script>
+</body>
+</html>
